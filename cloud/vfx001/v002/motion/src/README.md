@@ -23,7 +23,11 @@ OPENBLAS_NUM_THREADS=1 python src/check.py full
 python src/review.py
 bash src/encode.sh
 OPENBLAS_NUM_THREADS=1 python src/media_qc.py deliver
+bash src/tag.sh
+python src/tag_qc.py tagged
 ```
+
+Publish the three movies in tagged/. FFmpeg 7.1.6 left primaries and transfer unspecified in the first encode. The final stream copy writes Rec.709 primaries and matrix with sRGB transfer matching the AgX display output. tag_qc.py checks timestamps, the final tags and all RGB hashes against the initial compressed decode. Run it on a retrieved folder for a second byte and pixel check.
 
 Review typography uses Inter Regular and Bold and Space Grotesk Bold in the paths in review.py, plus DejaVu Sans Mono. Adjust those paths locally for a different Linux font installation. They do not affect the two clean movies. Reproducibility checks in this release cover the restored RGB anchors on the recorded runtime and complete downloaded film decodes. No cross-platform identity guarantee.
 
