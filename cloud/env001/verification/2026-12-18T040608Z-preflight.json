@@ -1,0 +1,23 @@
+{
+  "test": "ENV-001",
+  "scope": "non-canon diagnostic only",
+  "blender_version": "4.3.2",
+  "binary": "/usr/bin/blender",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "logical_cpus": 3,
+  "cycles_cpu": "PASS",
+  "save_reopen": "PASS",
+  "gpu_render": "NOT_RUN",
+  "detected_cycles_devices": [
+    {
+      "name": "AMD EPYC 9V74 80-Core Processor",
+      "type": "CPU"
+    }
+  ],
+  "render_seconds": 0.128,
+  "status": "PASS_CPU_SMOKE_TEST",
+  "outputs": [
+    "/workspace/work/ENV-001.xu0G2gvM/preflight/ENV001_diagnostic.blend",
+    "/workspace/work/ENV-001.xu0G2gvM/preflight/ENV001_cpu.png"
+  ]
+}

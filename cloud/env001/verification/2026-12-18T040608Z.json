@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-18T04:06:08.754123+00:00",
+  "blender_bpy": "4.3.2",
+  "python_embedded": "3.13.5",
+  "packages": [
+    "blender\t4.3.2+dfsg-2",
+    "blender-data\t4.3.2+dfsg-2",
+    "ffmpeg\t7:7.1.5-0+deb13u1"
+  ],
+  "cycles_devices_seen": [
+    "CPU"
+  ],
+  "render_device": "CPU",
+  "engine": "CYCLES",
+  "samples": 4,
+  "scene_reopened": true,
+  "png_size": [
+    1920,
+    1080
+  ],
+  "red_channel_sample_range": [
+    0.1725490242242813,
+    0.658823549747467
+  ],
+  "ffprobe": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "24/1",
+    "nb_read_frames": "2"
+  },
+  "sha256": {
+    "scene.blend": "3b7fc7cfd44ecd2b8e18d50cddc53596dfb74897daf6af96c4986bb8e5d58635",
+    "frame.png": "ebf027a98994420ddfd64a049785a270599cee4bf2be3cb4faebd135af812d3d",
+    "clip.mp4": "7ada989e1c5e3ba42d48086d82d9d71a0ec8d88f74c0fa3111dcbb023f8b0ba4",
+    "setup.sh": "4e2cde5c28599c069a475cde3a307ee3dc7af7542bce26f44f6175fdb27ba36b",
+    "smoke.sh": "3869c41bbf799f6276baf5d96a594460a8b7b601c9ae9e2928d2bd8954253811",
+    "smoke.py": "eb49828b1325c6348c00d4e4156525ddaf4ff9981ae4e7882add5bf1c384de03"
+  }
+}
