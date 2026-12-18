@@ -1,0 +1,7 @@
+# Measurement details after exploratory inspection
+
+These choices describe diagnosis of this material only. They are not historic production gates. The nominal centers (665, 346) and (640, 360) refer to the lens and frame, respectively. Y means FFmpeg decoded gray8. Fit a 3-parameter zoom and x,y translation to the periphery with radius >355 px on a 9 px grid, 24 px margin, Gaussian sigma 1.5 px. Use soft-L1 residual scale 2 codes. Measure the error on a separate spatial sample using unsmoothed gray8 and bilinear interpolation, excluding out-of-bounds coordinates and fit locations. Recheck the direction of the result with disk radii 110 and 175 and outer radius 400. Use no optical flow, synthesized motion or generative correction.
+
+Compare two controls to the recovered video. The opening-frame control uses its own first frame, so it only tests if the observed displacement exceeds a global transform. The second control compares the earlier upload directly at the matching index and via a search of all 192 upload frames on the outer landscape. Do not infer a specific original script from a good fit.
+
+Measure displacement of the central texture by subtracting the opening-frame prediction and summarize differences over time. A residual is a gray-level change, not motion in meters or proof of a gravity model. Inspect full-frame RGB hashes, timestamps, the longest exact hold and sampled crops. Identify the interval with center MAE >= 5 code values only as a descriptive marker. No assumption of impact time, physical event or closed cycle.
