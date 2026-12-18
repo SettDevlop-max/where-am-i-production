@@ -41,7 +41,7 @@ if __name__=='__main__' and sys.argv[-1]=='video':
     for f in range(1,193):
         for k,x in [('Control',48),('Effect',972)]:
             canvas.paste(pic(k,f).crop((596,55,1496,891)),(x,147))
-        d.rectangle((1160,10,1900,135),bg)
+        d.rectangle((1310,10,1900,135),bg)
         label(d,(1872,34),'F%03d   /   192'%f,t,paper,'ra')
         label(d,(1872,97),('Pergeseran puncak   %.2f px'%(strength(f)*35.6820265454)).replace('.',','),p,gold,'ra')
         d.rectangle((48,1062,1871,1066),line)
