@@ -1,0 +1,192 @@
+{
+  "repo": "makehumancommunity/mpfb2",
+  "revision": "232321450cb8f1090efb30dd70465c6749dc94d6",
+  "files": [
+    {
+      "path": "LICENSE.ASSETS.md",
+      "name": "LICENSE.ASSETS.md",
+      "sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c",
+      "size": 6962
+    },
+    {
+      "path": "LICENSE.md",
+      "name": "LICENSE.md",
+      "sha256": "5cefb60680cb9efd4550a2e65d719021cfbec9dad3658481d11d48ae863ce04d",
+      "size": 3188
+    },
+    {
+      "path": "src/mpfb/data/3dobjs/base.obj",
+      "name": "base.obj",
+      "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+      "size": 1749303
+    },
+    {
+      "path": "src/mpfb/data/rigs/standard/weights.game_engine.json",
+      "name": "weights.game_engine.json",
+      "sha256": "9f4a773e74ce5ba08415b4f30070338e9f75bae5971b5075b10cd6b9caa58473",
+      "size": 3026778
+    },
+    {
+      "path": "src/mpfb/data/rigs/standard/rig.game_engine.json",
+      "name": "rig.game_engine.json",
+      "sha256": "b324ddb4b707721c19630bfadb87c3e3b38eed3b6e4590bb3cead43ea918f799",
+      "size": 40936
+    },
+    {
+      "path": "src/mpfb/data/targets/macrodetails/caucasian-male-young.target.gz",
+      "name": "caucasian-male-young.target.gz",
+      "sha256": "ffe69537e53148edff2776204ba48cf3bf1f3cbc72966592c8a562ab80b07333",
+      "size": 127922
+    },
+    {
+      "path": "src/mpfb/data/targets/macrodetails/caucasian-male-old.target.gz",
+      "name": "caucasian-male-old.target.gz",
+      "sha256": "123cb7758c86aa2aa71d80ea0c8f5f4b3e96f394180edc1682e34720c4949df6",
+      "size": 112944
+    },
+    {
+      "path": "src/mpfb/data/targets/macrodetails/universal-male-young-averagemuscle-averageweight.target.gz",
+      "name": "universal-male-young-averagemuscle-averageweight.target.gz",
+      "sha256": "e814651195c53971503d9823d6841216718a561951ef064f81d132297f4fa494",
+      "size": 76
+    },
+    {
+      "path": "src/mpfb/data/targets/macrodetails/universal-male-young-maxmuscle-averageweight.target.gz",
+      "name": "universal-male-young-maxmuscle-averageweight.target.gz",
+      "sha256": "833caafc302bd9306de494f32ee1bc51d3a2e6641183329b031ac06ef0f4277e",
+      "size": 45597
+    },
+    {
+      "path": "src/mpfb/data/targets/macrodetails/universal-male-old-averagemuscle-averageweight.target.gz",
+      "name": "universal-male-old-averagemuscle-averageweight.target.gz",
+      "sha256": "3721ecc3f7a6af1d7c22ef20c709b1d37402445b3d203fe31e762b12356b59a6",
+      "size": 74
+    },
+    {
+      "path": "src/mpfb/data/targets/macrodetails/universal-male-old-maxmuscle-averageweight.target.gz",
+      "name": "universal-male-old-maxmuscle-averageweight.target.gz",
+      "sha256": "d2443e0ce0b3acc60ee68e5617ab15c9ee2dffc646ef4ea2411ab4d123310327",
+      "size": 46209
+    },
+    {
+      "path": "src/mpfb/data/targets/head/head-rectangular.target.gz",
+      "name": "head-rectangular.target.gz",
+      "sha256": "a4ff15dbcda4164e823c7a6f00c234cc62cb136b1c568198c7980bf9f2d358f2",
+      "size": 2936
+    },
+    {
+      "path": "src/mpfb/data/targets/head/head-square.target.gz",
+      "name": "head-square.target.gz",
+      "sha256": "94b484ae145970e5368706d4f42711f50e18fcbf7d9f1ee800572c3fa69f855a",
+      "size": 3350
+    },
+    {
+      "path": "src/mpfb/data/targets/head/head-scale-horiz-incr.target.gz",
+      "name": "head-scale-horiz-incr.target.gz",
+      "sha256": "671542640aec14d1740c1263deb0e274f3044edec761e6d4171329f0419be084",
+      "size": 21695
+    },
+    {
+      "path": "src/mpfb/data/targets/chin/chin-width-incr.target.gz",
+      "name": "chin-width-incr.target.gz",
+      "sha256": "68764b6ec7c923597beaaf643f71c41f00c93639d9bb522c169c279db2ad299e",
+      "size": 1110
+    },
+    {
+      "path": "src/mpfb/data/targets/chin/chin-prominent-incr.target.gz",
+      "name": "chin-prominent-incr.target.gz",
+      "sha256": "e0d5ec5e213b88719def0f43ddaa7107796fc02f7447e2b2f140d9fe513a6ac8",
+      "size": 565
+    },
+    {
+      "path": "src/mpfb/data/targets/chin/chin-bones-incr.target.gz",
+      "name": "chin-bones-incr.target.gz",
+      "sha256": "72c76aeb7956fb083aaf0d5efa00b2cdfa0f328eefc01d5e28f4610719de50c3",
+      "size": 3341
+    },
+    {
+      "path": "src/mpfb/data/targets/eyebrows/eyebrows-trans-down.target.gz",
+      "name": "eyebrows-trans-down.target.gz",
+      "sha256": "9f5bbb848e40d3a320492dd08ef8d1a926b50c7fd1ca279cf8f573e0f0cdd589",
+      "size": 1574
+    },
+    {
+      "path": "src/mpfb/data/targets/eyebrows/eyebrows-trans-forward.target.gz",
+      "name": "eyebrows-trans-forward.target.gz",
+      "sha256": "7bc54f886d3c2776829e47a7ed8b26d1e730ee473424fde7f3ff35137990f949",
+      "size": 1549
+    },
+    {
+      "path": "src/mpfb/data/targets/nose/nose-hump-incr.target.gz",
+      "name": "nose-hump-incr.target.gz",
+      "sha256": "ca6649d78752cca02fdb37f10804e021713b4fbfe2f85136e12b5787cc654aa6",
+      "size": 1368
+    },
+    {
+      "path": "src/mpfb/data/targets/nose/nose-scale-depth-incr.target.gz",
+      "name": "nose-scale-depth-incr.target.gz",
+      "sha256": "49f63b72f04f637ed38061acce579c0948d29175d949bf21e6bfed354c0a10bf",
+      "size": 1384
+    },
+    {
+      "path": "src/mpfb/data/targets/nose/nose-scale-horiz-decr.target.gz",
+      "name": "nose-scale-horiz-decr.target.gz",
+      "sha256": "95d8dc4a3589bbb6105191abc6e3cae47c3c424ce189b5f0a611dc098806060d",
+      "size": 1234
+    },
+    {
+      "path": "src/mpfb/data/targets/mouth/mouth-scale-horiz-incr.target.gz",
+      "name": "mouth-scale-horiz-incr.target.gz",
+      "sha256": "3bd6ff8195f77f0bcb586f3efec0eea1ae615eecba516e4d121025e40ed0ead2",
+      "size": 3925
+    },
+    {
+      "path": "src/mpfb/data/targets/mouth/mouth-upperlip-volume-decr.target.gz",
+      "name": "mouth-upperlip-volume-decr.target.gz",
+      "sha256": "b2f940f8187112ee233ddfcdfb4a025fa01ee878b17dc44c64971c96583e7caf",
+      "size": 580
+    },
+    {
+      "path": "src/mpfb/data/targets/mouth/mouth-lowerlip-volume-decr.target.gz",
+      "name": "mouth-lowerlip-volume-decr.target.gz",
+      "sha256": "01d4f0c2889b43d3b97e4c7c6179d1217214a7caa0073db36d09b2b4b6edcf18",
+      "size": 391
+    },
+    {
+      "path": "src/mpfb/data/targets/cheek/l-cheek-bones-incr.target.gz",
+      "name": "l-cheek-bones-incr.target.gz",
+      "sha256": "ea5aa60abcc2926e61cdabf5d40701c2b23b3f8027f949cea0b80bcbc55df301",
+      "size": 305
+    },
+    {
+      "path": "src/mpfb/data/targets/cheek/r-cheek-bones-incr.target.gz",
+      "name": "r-cheek-bones-incr.target.gz",
+      "sha256": "c608528b9e5e1c670179cfb502dab3d9478a77bb942f7c8186cd072a7369e9b9",
+      "size": 310
+    },
+    {
+      "path": "src/mpfb/data/targets/neck/neck-scale-horiz-incr.target.gz",
+      "name": "neck-scale-horiz-incr.target.gz",
+      "sha256": "8428be2a7c0e1554dbf6bb516e6ffbdfa564a8cc94d6a9ff08580c0127e44aeb",
+      "size": 2830
+    },
+    {
+      "path": "src/mpfb/data/targets/torso/torso-vshape-incr.target.gz",
+      "name": "torso-vshape-incr.target.gz",
+      "sha256": "e1fb879d1a59229f0127af161f7dcdb6a476b734ed3bcf84bea2b379590ce371",
+      "size": 19019
+    },
+    {
+      "path": "src/mpfb/data/targets/eyes/l-eye-bag-incr.target.gz",
+      "name": "l-eye-bag-incr.target.gz",
+      "sha256": "45bd5a9415b7da13e42fb1b8f33e8023d2948cdfa27e40cf393496e827d754b4",
+      "size": 355
+    },
+    {
+      "path": "src/mpfb/data/targets/eyes/r-eye-bag-incr.target.gz",
+      "name": "r-eye-bag-incr.target.gz",
+      "sha256": "552483d9b4cd846d5bc864e6866d8bc9db79fdf44233cb30be2d084e5d4373d0",
+      "size": 274
+    }
+  ]
+}
