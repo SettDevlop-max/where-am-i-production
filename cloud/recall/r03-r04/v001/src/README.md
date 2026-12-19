@@ -27,3 +27,14 @@ Compare track JSON and semantic digest on the reference build. Binary .blend ide
 ## Reproduction boundaries
 
 still.py is the archived single-frame renderer, invoked during the authorized run with Blender in background on the saved set and arguments after -- of out followed by one frame number. It writes PNG and EXR from the same render result and refuses existing plate names. No rerender needed or authorized. board.py takes the output folder and assembles the review diagram from existing display PNGs using the measured path. Keep overlays separate from plates. No external calls in these scripts.
+
+## Fit revision for subsequent blocking
+
+The three reference images and board belong to Set_v001. A supplemental static fit test found eight overlaps between the left rear worktop and parts of two racks outside the staff route. Preserve that source. Fit_v001 moves the rear workstation 0.34 m toward the door. The trajectory stays unchanged. This geometry correction has no new render. Do not label Set images as Fit renders.
+
+```sh
+blender -b --disable-autoexec scratch/test.blend --python-exit-code 1 -P src/fit.py -- scratch/fit.blend
+blender -b --disable-autoexec scratch/fit.blend --python-exit-code 1 -P src/validate.py -- scratch/fit.json
+```
+
+Compare scratch/fit.json with logs/fit.json in SourceQC. The tests cover the designated furniture pairs and trajectory, not all possible intersections in a complete building.
