@@ -1,0 +1,8 @@
+#!/bin/bash
+set -eu
+root=$(cd "$(dirname "$0")/.." && pwd)
+export BLENDER_USER_CONFIG="$root/sandbox/config"
+export BLENDER_USER_SCRIPTS="$root/sandbox/scripts"
+export BLENDER_USER_EXTENSIONS="$root/sandbox/extensions"
+export XDG_CACHE_HOME="$root/sandbox/cache"
+exec "$root/apps/blender-5.2.6-linux-x64/blender" --disable-autoexec "$@"
